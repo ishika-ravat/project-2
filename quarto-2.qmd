@@ -1,6 +1,11 @@
 ---
 title: "Quarto 2"
 format: html
+execute:
+  echo: false
 ---
 
-*_files
+
+```{r}
+suppressPackageStartupMessages(library(tidyverse))
+```
